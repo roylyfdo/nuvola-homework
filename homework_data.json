@@ -43,7 +43,7 @@
     "subject": "Tecnologia",
     "givenDate": "2026-11-24",
     "dueDate": "2026-12-01",
-    "completedDate": null,
+    "completedDate": "2026-11-28",
     "tasks": [
       {
         "id": "task-1795524693030-tgzh",
@@ -53,7 +53,7 @@
       {
         "id": "task-1795524693030-hc6g",
         "text": "Colorare i moduli siglati e continuare ad esercitarsi, in vista della verifica di martedì prossimo.",
-        "completed": false
+        "completed": true
       },
       {
         "id": "task-1795524693030-vktf",
