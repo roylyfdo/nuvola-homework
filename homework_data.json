@@ -123,8 +123,13 @@
     "completedDate": null,
     "tasks": [
       {
-        "id": "task-1795792044403-7wuq",
-        "text": "Geometria ripassare tutto sui segmenti eseguite la scheda allegata",
+        "id": "task-1795876905136-uwyw",
+        "text": "Geometria ripassare tutto sui segmenti",
+        "completed": false
+      },
+      {
+        "id": "task-1795876905137-o4fj",
+        "text": "eseguite la scheda allegata",
         "completed": false
       }
     ]
