@@ -120,12 +120,12 @@
     "subject": "Matematica",
     "givenDate": "2026-11-27",
     "dueDate": "2026-12-01",
-    "completedDate": null,
+    "completedDate": "2026-11-29",
     "tasks": [
       {
         "id": "task-1795876905136-uwyw",
         "text": "Geometria ripassare tutto sui segmenti",
-        "completed": false
+        "completed": true
       },
       {
         "id": "task-1795876905137-o4fj",
