@@ -67,7 +67,7 @@
     "subject": "Geografia",
     "givenDate": "2026-11-25",
     "dueDate": "2026-12-02",
-    "completedDate": null,
+    "completedDate": "2026-11-29",
     "tasks": [
       {
         "id": "task-1795609928883-vnbx",
@@ -77,7 +77,7 @@
       {
         "id": "task-1795609928885-yq6r",
         "text": "Sul quaderno confronta in un ELENCO la tua carta mentale con il lucido considerando: Le proporzioni, il nome degli stati e i relativi punti cardinali…",
-        "completed": false
+        "completed": true
       },
       {
         "id": "task-1795609928885-bgs3",
