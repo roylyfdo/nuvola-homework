@@ -129,7 +129,7 @@
     "subject": "Inglese",
     "givenDate": "2026-11-30",
     "dueDate": "2026-12-02",
-    "completedDate": "2026-11-30",
+    "completedDate": null,
     "tasks": [
       {
         "id": "task-1796041976725-8lpm",
@@ -139,7 +139,7 @@
       {
         "id": "task-1796041976726-cwnt",
         "text": "fai esercizio 6 di pag. 47 (tutto su Fuctions)",
-        "completed": true
+        "completed": false
       }
     ]
   },
