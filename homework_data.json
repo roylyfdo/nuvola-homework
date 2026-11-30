@@ -43,12 +43,12 @@
     "subject": "Tecnologia",
     "givenDate": "2026-11-24",
     "dueDate": "2026-12-01",
-    "completedDate": "2026-11-28",
+    "completedDate": null,
     "tasks": [
       {
         "id": "task-1795524693030-tgzh",
         "text": "Eseguire il modulo bicolore su classroom, triplicando i quadretti.",
-        "completed": true
+        "completed": false
       },
       {
         "id": "task-1795524693030-hc6g",
