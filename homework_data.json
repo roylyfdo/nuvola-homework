@@ -148,12 +148,12 @@
     "subject": "Spagnolo",
     "givenDate": "2026-11-30",
     "dueDate": "2026-12-02",
-    "completedDate": null,
+    "completedDate": "2026-11-30",
     "tasks": [
       {
         "id": "task-1796042009956-zpeo",
         "text": "Creare un albero genealogico immaginario sul quaderno.",
-        "completed": false
+        "completed": true
       }
     ]
   }
