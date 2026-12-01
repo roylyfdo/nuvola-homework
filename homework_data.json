@@ -74,5 +74,19 @@
         "completed": true
       }
     ]
+  },
+  {
+    "id": "box-1796127974926",
+    "subject": "Italiano",
+    "givenDate": "2026-12-01",
+    "dueDate": "2026-12-03",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1796127974926-r34w",
+        "text": "Studiare gli appunti sul quaderno (regole) e radice e desinenza",
+        "completed": false
+      }
+    ]
   }
 ]
