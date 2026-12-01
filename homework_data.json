@@ -1,68 +1,5 @@
 [
   {
-    "id": "box-1795524600639",
-    "subject": "Italiano",
-    "givenDate": "2026-11-24",
-    "dueDate": "2026-12-01",
-    "completedDate": "2026-11-27",
-    "tasks": [
-      {
-        "id": "task-1795696433082-fo1n",
-        "text": "Antologia> Ripassare fiaba e favola.",
-        "completed": true
-      },
-      {
-        "id": "task-1795696433082-ixnl",
-        "text": "Lettura pag 144",
-        "completed": true
-      },
-      {
-        "id": "task-1795696433082-bi9g",
-        "text": "rispondi sul libro es pag 145 dal n 1 al n7",
-        "completed": true
-      },
-      {
-        "id": "task-1795696433082-kmy8",
-        "text": "Compito aggiuntivo per richiami multipli alla classe che disturba durante i cambi di orario urlando e schiamazzando in modo insostenibile> Pag 132/133 leggi e schematizza le informazioni sul quaderno fino a Fedro compreso",
-        "completed": true
-      },
-      {
-        "id": "task-1795696433082-xsfq",
-        "text": "Studiarele particolarità ortografiche spiegate.",
-        "completed": true
-      },
-      {
-        "id": "task-1795696433082-0u1y",
-        "text": "Pag 57 es n3,pag 73 es n1,2,3",
-        "completed": true
-      }
-    ]
-  },
-  {
-    "id": "box-1795524693030",
-    "subject": "Tecnologia",
-    "givenDate": "2026-11-24",
-    "dueDate": "2026-12-01",
-    "completedDate": "2026-11-30",
-    "tasks": [
-      {
-        "id": "task-1795524693030-tgzh",
-        "text": "Eseguire il modulo bicolore su classroom, triplicando i quadretti.",
-        "completed": true
-      },
-      {
-        "id": "task-1795524693030-hc6g",
-        "text": "Colorare i moduli siglati e continuare ad esercitarsi, in vista della verifica di martedì prossimo.",
-        "completed": true
-      },
-      {
-        "id": "task-1795524693030-vktf",
-        "text": "Portare fogli protocollo e matite colorate",
-        "completed": true
-      }
-    ]
-  },
-  {
     "id": "box-1795609928885",
     "subject": "Geografia",
     "givenDate": "2026-11-25",
@@ -87,25 +24,6 @@
       {
         "id": "task-1795609928885-cul0",
         "text": "anche il linguaggio specifico appuntato e spiegato",
-        "completed": true
-      }
-    ]
-  },
-  {
-    "id": "box-1795792044404",
-    "subject": "Matematica",
-    "givenDate": "2026-11-27",
-    "dueDate": "2026-12-01",
-    "completedDate": "2026-11-30",
-    "tasks": [
-      {
-        "id": "task-1795876905136-uwyw",
-        "text": "Geometria ripassare tutto sui segmenti",
-        "completed": true
-      },
-      {
-        "id": "task-1795876905137-o4fj",
-        "text": "eseguite la scheda allegata",
         "completed": true
       }
     ]
