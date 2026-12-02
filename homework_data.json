@@ -45,5 +45,29 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1796193240721",
+    "subject": "Storia",
+    "givenDate": "2026-11-30",
+    "dueDate": "2026-12-14",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1796193240720-9t9f",
+        "text": "Studiare la fotocopia del sistema curtense e feudale.",
+        "completed": false
+      },
+      {
+        "id": "task-1796193240721-yyv2",
+        "text": "Studiare pagg 46/47 e 48 e le prime informazioni sui Longobardi anche in fotocopia *corredi donne e uomini.",
+        "completed": false
+      },
+      {
+        "id": "task-1796193240721-bxhy",
+        "text": "Es n1 pag 45 sul libro",
+        "completed": false
+      }
+    ]
   }
 ]
