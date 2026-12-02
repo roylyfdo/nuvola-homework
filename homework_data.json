@@ -94,12 +94,12 @@
     "subject": "Inglese",
     "givenDate": "2026-12-02",
     "dueDate": "2026-12-04",
-    "completedDate": null,
+    "completedDate": "2026-12-02",
     "tasks": [
       {
         "id": "task-1796214457923-1j46",
         "text": "da pag. 48 a 53.",
-        "completed": false
+        "completed": true
       }
     ]
   },
