@@ -69,5 +69,24 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1796193295191",
+    "subject": "Tecnologia",
+    "givenDate": "2026-12-01",
+    "dueDate": "2026-12-15",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1796193295191-uuux",
+        "text": "Studiare pag.15 e 16",
+        "completed": false
+      },
+      {
+        "id": "task-1796193295191-e374",
+        "text": "ripassare da pag.1 per interrogazioni",
+        "completed": false
+      }
+    ]
   }
 ]
