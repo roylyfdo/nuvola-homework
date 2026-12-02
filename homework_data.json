@@ -102,5 +102,34 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1796214556056",
+    "subject": "Geografia",
+    "givenDate": "2026-12-02",
+    "dueDate": "2026-12-09",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1796214556056-983x",
+        "text": "Studiapagg 52-53.",
+        "completed": false
+      },
+      {
+        "id": "task-1796214556056-fn1m",
+        "text": "esercizio infondo a pag 53 sul libro,",
+        "completed": false
+      },
+      {
+        "id": "task-1796214556056-ldmm",
+        "text": "es pag 52",
+        "completed": false
+      },
+      {
+        "id": "task-1796214556056-9s0k",
+        "text": "Leggi la carta sul libro",
+        "completed": false
+      }
+    ]
   }
 ]
