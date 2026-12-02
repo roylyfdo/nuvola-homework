@@ -32,7 +32,7 @@
     "subject": "Matematica",
     "givenDate": "2026-12-01",
     "dueDate": "2026-12-03",
-    "completedDate": null,
+    "completedDate": "2026-12-02",
     "tasks": [
       {
         "id": "task-1796128017140-ptql",
@@ -42,7 +42,7 @@
       {
         "id": "task-1796128017140-d61k",
         "text": "Ripassare tutto sui segmenti",
-        "completed": false
+        "completed": true
       }
     ]
   },
