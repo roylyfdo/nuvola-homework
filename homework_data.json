@@ -1,34 +1,5 @@
 [
   {
-    "id": "box-1795609928885",
-    "subject": "Geografia",
-    "givenDate": "2026-11-25",
-    "dueDate": "2026-12-02",
-    "completedDate": "2026-11-30",
-    "tasks": [
-      {
-        "id": "task-1795609928883-vnbx",
-        "text": "Concludi il lucido secondo le indicazioni, coloralo con le matite no pennarelli.",
-        "completed": true
-      },
-      {
-        "id": "task-1795609928885-yq6r",
-        "text": "Sul quaderno confronta in un ELENCO la tua carta mentale con il lucido considerando: Le proporzioni, il nome degli stati e i relativi punti cardinali…",
-        "completed": true
-      },
-      {
-        "id": "task-1795609928885-bgs3",
-        "text": "Studiare pagg 50,51,",
-        "completed": true
-      },
-      {
-        "id": "task-1795609928885-cul0",
-        "text": "anche il linguaggio specifico appuntato e spiegato",
-        "completed": true
-      }
-    ]
-  },
-  {
     "id": "box-1795792097087",
     "subject": "Italiano",
     "givenDate": "2026-11-27",
@@ -38,39 +9,6 @@
       {
         "id": "task-1795792138483-z52b",
         "text": "Concludi il breve riassunto del cap 5 iniziato in classe dopo la lettura",
-        "completed": true
-      }
-    ]
-  },
-  {
-    "id": "box-1796041976726",
-    "subject": "Inglese",
-    "givenDate": "2026-11-30",
-    "dueDate": "2026-12-02",
-    "completedDate": "2026-11-30",
-    "tasks": [
-      {
-        "id": "task-1796041976725-8lpm",
-        "text": "Traduci il paragrafo su Enzo di pag. 46",
-        "completed": true
-      },
-      {
-        "id": "task-1796041976726-cwnt",
-        "text": "fai esercizio 6 di pag. 47 (tutto su Fuctions)",
-        "completed": true
-      }
-    ]
-  },
-  {
-    "id": "box-1796042009956",
-    "subject": "Spagnolo",
-    "givenDate": "2026-11-30",
-    "dueDate": "2026-12-02",
-    "completedDate": "2026-11-30",
-    "tasks": [
-      {
-        "id": "task-1796042009956-zpeo",
-        "text": "Creare un albero genealogico immaginario sul quaderno.",
         "completed": true
       }
     ]
