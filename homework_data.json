@@ -14,25 +14,6 @@
     ]
   },
   {
-    "id": "box-1796128017140",
-    "subject": "Matematica",
-    "givenDate": "2026-12-01",
-    "dueDate": "2026-12-03",
-    "completedDate": null,
-    "tasks": [
-      {
-        "id": "task-1796128017140-ptql",
-        "text": "Completare i problemi iniziati in classe",
-        "completed": true
-      },
-      {
-        "id": "task-1796128017140-d61k",
-        "text": "Ripassare tutto sui segmenti",
-        "completed": false
-      }
-    ]
-  },
-  {
     "id": "box-1796193240721",
     "subject": "Storia",
     "givenDate": "2026-11-30",
