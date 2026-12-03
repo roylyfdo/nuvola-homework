@@ -14,25 +14,11 @@
     ]
   },
   {
-    "id": "box-1796127974926",
-    "subject": "Italiano",
-    "givenDate": "2026-12-01",
-    "dueDate": "2026-12-03",
-    "completedDate": "2026-12-02",
-    "tasks": [
-      {
-        "id": "task-1796127974926-r34w",
-        "text": "Studiare gli appunti sul quaderno (regole) e radice e desinenza",
-        "completed": true
-      }
-    ]
-  },
-  {
     "id": "box-1796128017140",
     "subject": "Matematica",
     "givenDate": "2026-12-01",
     "dueDate": "2026-12-03",
-    "completedDate": "2026-12-02",
+    "completedDate": null,
     "tasks": [
       {
         "id": "task-1796128017140-ptql",
@@ -42,7 +28,7 @@
       {
         "id": "task-1796128017140-d61k",
         "text": "Ripassare tutto sui segmenti",
-        "completed": true
+        "completed": false
       }
     ]
   },
@@ -61,7 +47,7 @@
       {
         "id": "task-1796193240721-yyv2",
         "text": "Studiare pagg 46/47 e 48 e le prime informazioni sui Longobardi anche in fotocopia *corredi donne e uomini.",
-        "completed": true
+        "completed": false
       },
       {
         "id": "task-1796193240721-bxhy",
