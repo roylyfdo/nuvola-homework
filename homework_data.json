@@ -137,5 +137,19 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1796412772150",
+    "subject": "Matematica",
+    "givenDate": "2026-12-04",
+    "dueDate": "2026-12-10",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1796412772150-nzyd",
+        "text": "Aritmetica:da pg118 a pg. 125",
+        "completed": false
+      }
+    ]
   }
 ]
