@@ -113,5 +113,29 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1796412725883",
+    "subject": "Italiano",
+    "givenDate": "2026-12-03",
+    "dueDate": "2026-12-10",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1796412725883-hh7o",
+        "text": "Studiare verbi servili e fraseologici.",
+        "completed": false
+      },
+      {
+        "id": "task-1796412725883-q7fl",
+        "text": "Leggi pag 363 libro blu, solo verbi spiegati.",
+        "completed": false
+      },
+      {
+        "id": "task-1796412725883-9cj5",
+        "text": "Quad operativo pag 191 n 3, pag 194 n 13, pag 127 n 3",
+        "completed": false
+      }
+    ]
   }
 ]
