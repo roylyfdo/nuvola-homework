@@ -165,5 +165,24 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1796412901188",
+    "subject": "Italiano",
+    "givenDate": "2026-12-04",
+    "dueDate": "2026-12-11",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1796412901185-m1eq",
+        "text": "Concludere riassunto lettura di classe cap6.",
+        "completed": false
+      },
+      {
+        "id": "task-1796412901188-y9ah",
+        "text": "Sul quaderno di antologia fai una sezione cchiamata DIZIONARIO o LESSICO> ceerca sul dizionario e scrivi o significati delle parole> erto, tumulto, sgargiante",
+        "completed": false
+      }
+    ]
   }
 ]
