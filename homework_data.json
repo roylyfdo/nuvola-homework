@@ -47,7 +47,7 @@
     "subject": "Geografia",
     "givenDate": "2026-12-02",
     "dueDate": "2026-12-09",
-    "completedDate": null,
+    "completedDate": "2026-12-07",
     "tasks": [
       {
         "id": "task-1796214556056-983x",
@@ -67,7 +67,7 @@
       {
         "id": "task-1796214556056-9s0k",
         "text": "Leggi la carta sul libro",
-        "completed": false
+        "completed": true
       }
     ]
   },
@@ -95,7 +95,7 @@
       {
         "id": "task-1796412597749-20ba",
         "text": "Fai pag. 187 e 188.",
-        "completed": false
+        "completed": true
       },
       {
         "id": "task-1796412597749-pe9o",
