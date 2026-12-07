@@ -119,12 +119,12 @@
     "subject": "Italiano",
     "givenDate": "2026-12-03",
     "dueDate": "2026-12-10",
-    "completedDate": null,
+    "completedDate": "2026-12-07",
     "tasks": [
       {
         "id": "task-1796412725883-hh7o",
         "text": "Studiare verbi servili e fraseologici.",
-        "completed": false
+        "completed": true
       },
       {
         "id": "task-1796412725883-q7fl",
@@ -134,7 +134,7 @@
       {
         "id": "task-1796412725883-9cj5",
         "text": "Quad operativo pag 191 n 3, pag 194 n 13, pag 127 n 3",
-        "completed": false
+        "completed": true
       }
     ]
   },
