@@ -76,12 +76,12 @@
     "subject": "Spagnolo",
     "givenDate": "2026-12-02",
     "dueDate": "2026-12-09",
-    "completedDate": null,
+    "completedDate": "2026-12-08",
     "tasks": [
       {
         "id": "task-1796214609847-wcqb",
         "text": "Studiare bene le nazionalità e la famiglia per interrogazione di mercoledì.",
-        "completed": false
+        "completed": true
       }
     ]
   },
