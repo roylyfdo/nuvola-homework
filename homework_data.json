@@ -157,12 +157,12 @@
     "subject": "Musica",
     "givenDate": "2026-12-03",
     "dueDate": "2026-12-10",
-    "completedDate": null,
+    "completedDate": "2026-12-08",
     "tasks": [
       {
         "id": "task-1796412820566-lpwo",
         "text": "Studio per la verifica pag. R42 e da 45 a 49 + quaderno",
-        "completed": false
+        "completed": true
       }
     ]
   },
