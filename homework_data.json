@@ -90,7 +90,7 @@
     "subject": "Inglese",
     "givenDate": "2026-12-04",
     "dueDate": "2026-12-09",
-    "completedDate": null,
+    "completedDate": "2026-12-08",
     "tasks": [
       {
         "id": "task-1796412597749-20ba",
@@ -110,7 +110,7 @@
       {
         "id": "task-1796412597749-3k1g",
         "text": "Esercitati anche su Agendaweb se serve.",
-        "completed": false
+        "completed": true
       }
     ]
   },
