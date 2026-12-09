@@ -131,5 +131,29 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1796819678976",
+    "subject": "Spagnolo",
+    "givenDate": "2026-12-09",
+    "dueDate": "2026-12-14",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1796819678975-p9rw",
+        "text": "Fare esercizi 5 e 6 a pagina 50.",
+        "completed": false
+      },
+      {
+        "id": "task-1796819678976-jfeh",
+        "text": "Pagina 61.",
+        "completed": false
+      },
+      {
+        "id": "task-1796819678976-3fqy",
+        "text": "Pagina 62, esercizio 16.",
+        "completed": false
+      }
+    ]
   }
 ]
