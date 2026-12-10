@@ -66,7 +66,7 @@
     "subject": "Inglese",
     "givenDate": "2026-12-09",
     "dueDate": "2026-12-11",
-    "completedDate": null,
+    "completedDate": "2026-12-10",
     "tasks": [
       {
         "id": "task-1796819596596-xtnw",
@@ -76,7 +76,7 @@
       {
         "id": "task-1796819596596-lx3g",
         "text": "preparati per la verifica - vedi registro (scorsa volta) e in classroom.",
-        "completed": false
+        "completed": true
       }
     ]
   },
