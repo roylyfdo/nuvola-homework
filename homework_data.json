@@ -109,12 +109,12 @@
     "subject": "Geografia",
     "givenDate": "2026-12-09",
     "dueDate": "2026-12-16",
-    "completedDate": null,
+    "completedDate": "2026-12-10",
     "tasks": [
       {
         "id": "task-1796819774366-4ti3",
         "text": "Studiare gli appunti sul planisfero in fotocopia. Chi non aveva i materiale si fa prestare da un compagno e copia a casa per completare il planisfero come spiegato in classe.",
-        "completed": false
+        "completed": true
       },
       {
         "id": "task-1796819774366-wgau",
