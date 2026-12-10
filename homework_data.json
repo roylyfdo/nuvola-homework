@@ -122,5 +122,19 @@
         "completed": true
       }
     ]
+  },
+  {
+    "id": "box-1796905230219",
+    "subject": "Italiano",
+    "givenDate": "2026-12-10",
+    "dueDate": "2026-12-15",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1796905230219-9n21",
+        "text": "Quad operativo pag 128 es n 6 analizzare tutti i verbi sul quad come svolto in classe per l’es n 4",
+        "completed": false
+      }
+    ]
   }
 ]
