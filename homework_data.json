@@ -43,58 +43,6 @@
     ]
   },
   {
-    "id": "box-1796412725883",
-    "subject": "Italiano",
-    "givenDate": "2026-12-03",
-    "dueDate": "2026-12-10",
-    "completedDate": "2026-12-07",
-    "tasks": [
-      {
-        "id": "task-1796412725883-hh7o",
-        "text": "Studiare verbi servili e fraseologici.",
-        "completed": true
-      },
-      {
-        "id": "task-1796412725883-q7fl",
-        "text": "Leggi pag 363 libro blu, solo verbi spiegati.",
-        "completed": true
-      },
-      {
-        "id": "task-1796412725883-9cj5",
-        "text": "Quad operativo pag 191 n 3, pag 194 n 13, pag 127 n 3",
-        "completed": true
-      }
-    ]
-  },
-  {
-    "id": "box-1796412772150",
-    "subject": "Matematica",
-    "givenDate": "2026-12-04",
-    "dueDate": "2026-12-10",
-    "completedDate": "2026-12-08",
-    "tasks": [
-      {
-        "id": "task-1796412772150-nzyd",
-        "text": "Aritmetica:da pg118 a pg. 125",
-        "completed": true
-      }
-    ]
-  },
-  {
-    "id": "box-1796412820566",
-    "subject": "Musica",
-    "givenDate": "2026-12-03",
-    "dueDate": "2026-12-10",
-    "completedDate": "2026-12-08",
-    "tasks": [
-      {
-        "id": "task-1796412820566-lpwo",
-        "text": "Studio per la verifica pag. R42 e da 45 a 49 + quaderno",
-        "completed": true
-      }
-    ]
-  },
-  {
     "id": "box-1796412901188",
     "subject": "Italiano",
     "givenDate": "2026-12-04",
