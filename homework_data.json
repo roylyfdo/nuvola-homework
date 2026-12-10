@@ -136,5 +136,19 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1796905269527",
+    "subject": "Italiano",
+    "givenDate": "2026-12-10",
+    "dueDate": "2026-12-17",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1796905269527-648z",
+        "text": "Studiare bene i verbi essere e avere modo indicativo. Prepararsi per verifica scritta",
+        "completed": false
+      }
+    ]
   }
 ]
