@@ -131,5 +131,24 @@
         "completed": true
       }
     ]
+  },
+  {
+    "id": "box-1797014748448",
+    "subject": "Matematica",
+    "givenDate": "2026-12-11",
+    "dueDate": "2026-12-17",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1797014748448-fl42",
+        "text": "Aritmetica: pg 176 es. 571-574-576-579 -594",
+        "completed": false
+      },
+      {
+        "id": "task-1797014748448-nqt1",
+        "text": "pg. 184 :-690-692 688",
+        "completed": false
+      }
+    ]
   }
 ]
