@@ -131,5 +131,24 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1796992473515",
+    "subject": "Inglese",
+    "givenDate": "2026-12-11",
+    "dueDate": "2026-12-14",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1796992473514-c214",
+        "text": "es. 1 pag. 54",
+        "completed": false
+      },
+      {
+        "id": "task-1796992473515-8a3i",
+        "text": "pag. 184, copia il testo del karaoke caricato in classroom fermando di tanto in tanto il video (in culture).",
+        "completed": false
+      }
+    ]
   }
 ]
