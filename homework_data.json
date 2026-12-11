@@ -62,25 +62,6 @@
     ]
   },
   {
-    "id": "box-1796819596596",
-    "subject": "Inglese",
-    "givenDate": "2026-12-09",
-    "dueDate": "2026-12-11",
-    "completedDate": "2026-12-10",
-    "tasks": [
-      {
-        "id": "task-1796819596596-xtnw",
-        "text": "es. 3, 4, 5 pag. 189",
-        "completed": true
-      },
-      {
-        "id": "task-1796819596596-lx3g",
-        "text": "preparati per la verifica - vedi registro (scorsa volta) e in classroom.",
-        "completed": true
-      }
-    ]
-  },
-  {
     "id": "box-1796819678976",
     "subject": "Spagnolo",
     "givenDate": "2026-12-09",
