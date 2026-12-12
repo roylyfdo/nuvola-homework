@@ -137,7 +137,7 @@
     "subject": "Matematica",
     "givenDate": "2026-12-11",
     "dueDate": "2026-12-17",
-    "completedDate": null,
+    "completedDate": "2026-12-12",
     "tasks": [
       {
         "id": "task-1797014748448-fl42",
@@ -147,7 +147,7 @@
       {
         "id": "task-1797014748448-nqt1",
         "text": "pg. 184 :-690-692 688",
-        "completed": false
+        "completed": true
       }
     ]
   }
