@@ -28,7 +28,7 @@
     "subject": "Tecnologia",
     "givenDate": "2026-12-01",
     "dueDate": "2026-12-15",
-    "completedDate": null,
+    "completedDate": "2026-12-12",
     "tasks": [
       {
         "id": "task-1796193295191-uuux",
@@ -38,7 +38,7 @@
       {
         "id": "task-1796193295191-e374",
         "text": "ripassare da pag.1 per interrogazioni",
-        "completed": false
+        "completed": true
       }
     ]
   },
