@@ -1,29 +1,5 @@
 [
   {
-    "id": "box-1796193240721",
-    "subject": "Storia",
-    "givenDate": "2026-11-30",
-    "dueDate": "2026-12-14",
-    "completedDate": "2026-12-13",
-    "tasks": [
-      {
-        "id": "task-1796193240720-9t9f",
-        "text": "Studiare la fotocopia del sistema curtense e feudale.",
-        "completed": true
-      },
-      {
-        "id": "task-1796193240721-yyv2",
-        "text": "Studiare pagg 46/47 e 48 e le prime informazioni sui Longobardi anche in fotocopia *corredi donne e uomini.",
-        "completed": true
-      },
-      {
-        "id": "task-1796193240721-bxhy",
-        "text": "Es n1 pag 45 sul libro",
-        "completed": true
-      }
-    ]
-  },
-  {
     "id": "box-1796193295191",
     "subject": "Tecnologia",
     "givenDate": "2026-12-01",
@@ -38,30 +14,6 @@
       {
         "id": "task-1796193295191-e374",
         "text": "ripassare da pag.1 per interrogazioni",
-        "completed": true
-      }
-    ]
-  },
-  {
-    "id": "box-1796819678976",
-    "subject": "Spagnolo",
-    "givenDate": "2026-12-09",
-    "dueDate": "2026-12-14",
-    "completedDate": "2026-12-10",
-    "tasks": [
-      {
-        "id": "task-1796819678975-p9rw",
-        "text": "Fare esercizi 5 e 6 a pagina 50.",
-        "completed": true
-      },
-      {
-        "id": "task-1796819678976-jfeh",
-        "text": "Pagina 61.",
-        "completed": true
-      },
-      {
-        "id": "task-1796819678976-3fqy",
-        "text": "Pagina 62, esercizio 16.",
         "completed": true
       }
     ]
@@ -109,25 +61,6 @@
       {
         "id": "task-1796905269527-648z",
         "text": "Studiare bene i verbi essere e avere modo indicativo. Prepararsi per verifica scritta",
-        "completed": true
-      }
-    ]
-  },
-  {
-    "id": "box-1796992473515",
-    "subject": "Inglese",
-    "givenDate": "2026-12-11",
-    "dueDate": "2026-12-14",
-    "completedDate": "2026-12-11",
-    "tasks": [
-      {
-        "id": "task-1796992473514-c214",
-        "text": "es. 1 pag. 54",
-        "completed": true
-      },
-      {
-        "id": "task-1796992473515-8a3i",
-        "text": "pag. 184, copia il testo del karaoke caricato in classroom fermando di tanto in tanto il video (in culture).",
         "completed": true
       }
     ]
