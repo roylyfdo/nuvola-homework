@@ -97,5 +97,19 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1797253390819",
+    "subject": "Storia",
+    "givenDate": "2026-12-14",
+    "dueDate": "2026-12-21",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1797253390818-by7v",
+        "text": "Studiare le pagg 49 e 50 (in alto)",
+        "completed": false
+      }
+    ]
   }
 ]
