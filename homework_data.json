@@ -108,12 +108,12 @@
       {
         "id": "task-1797271897287-x736",
         "text": "Studiare le pagg 49 e 50 (in alto)",
-        "completed": false
+        "completed": true
       },
       {
         "id": "task-1797271897294-6hg8",
         "text": "la fotocopia \"origini di Brescia\". Pag 51 completa",
-        "completed": true
+        "completed": false
       },
       {
         "id": "task-1797271897294-wkws",
