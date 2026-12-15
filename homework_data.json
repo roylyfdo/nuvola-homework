@@ -88,5 +88,34 @@
         "completed": true
       }
     ]
+  },
+  {
+    "id": "box-1797337920225",
+    "subject": "Italiano",
+    "givenDate": "2026-12-15",
+    "dueDate": "2026-12-17",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1797337920225-nxph",
+        "text": "Studiare/ripasssare verbi essere e avere indicativo.",
+        "completed": false
+      },
+      {
+        "id": "task-1797337920225-5xf6",
+        "text": "Sul libro blu pag 286 es n 3,",
+        "completed": false
+      },
+      {
+        "id": "task-1797337920225-nse5",
+        "text": "pag 287 es n 5,6.",
+        "completed": false
+      },
+      {
+        "id": "task-1797337920225-4uq6",
+        "text": "prepararsi per la verifica verbi.",
+        "completed": false
+      }
+    ]
   }
 ]
