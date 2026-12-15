@@ -117,5 +117,24 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1797338007186",
+    "subject": "Italiano",
+    "givenDate": "2026-12-15",
+    "dueDate": "2026-12-22",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1797338007186-fagd",
+        "text": "Antologia: Lettura pag 211 La reegina delle nevi",
+        "completed": false
+      },
+      {
+        "id": "task-1797338007186-dddz",
+        "text": "e riassunto scritto massimo 15 righe",
+        "completed": false
+      }
+    ]
   }
 ]
