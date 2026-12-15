@@ -104,7 +104,7 @@
       {
         "id": "task-1797337920225-5xf6",
         "text": "Sul libro blu pag 286 es n 3,",
-        "completed": false
+        "completed": true
       },
       {
         "id": "task-1797337920225-nse5",
@@ -128,7 +128,7 @@
       {
         "id": "task-1797338007186-fagd",
         "text": "Antologia: Lettura pag 211 La reegina delle nevi",
-        "completed": false
+        "completed": true
       },
       {
         "id": "task-1797338007186-dddz",
