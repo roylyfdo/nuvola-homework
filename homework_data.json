@@ -1,24 +1,5 @@
 [
   {
-    "id": "box-1796193295191",
-    "subject": "Tecnologia",
-    "givenDate": "2026-12-01",
-    "dueDate": "2026-12-15",
-    "completedDate": "2026-12-12",
-    "tasks": [
-      {
-        "id": "task-1796193295191-uuux",
-        "text": "Studiare pag.15 e 16",
-        "completed": true
-      },
-      {
-        "id": "task-1796193295191-e374",
-        "text": "ripassare da pag.1 per interrogazioni",
-        "completed": true
-      }
-    ]
-  },
-  {
     "id": "box-1796819774366",
     "subject": "Geografia",
     "givenDate": "2026-12-09",
@@ -33,20 +14,6 @@
       {
         "id": "task-1796819774366-wgau",
         "text": "pag 118-119 n1 completare l'esercizio osservando le immagini",
-        "completed": true
-      }
-    ]
-  },
-  {
-    "id": "box-1796905230219",
-    "subject": "Italiano",
-    "givenDate": "2026-12-10",
-    "dueDate": "2026-12-15",
-    "completedDate": "2026-12-10",
-    "tasks": [
-      {
-        "id": "task-1796905230219-9n21",
-        "text": "Quad operativo pag 128 es n 6 analizzare tutti i verbi sul quad come svolto in classe per l’es n 4",
         "completed": true
       }
     ]
