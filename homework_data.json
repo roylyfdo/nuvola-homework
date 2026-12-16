@@ -103,5 +103,24 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1797423984686",
+    "subject": "Inglese",
+    "givenDate": "2026-12-16",
+    "dueDate": "2026-12-18",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1797423984685-vrr1",
+        "text": "Copia e traduci in Functions il dialogo di pag. 56",
+        "completed": false
+      },
+      {
+        "id": "task-1797423984686-31hm",
+        "text": "fai l'es. 2 di pag. 56",
+        "completed": false
+      }
+    ]
   }
 ]
