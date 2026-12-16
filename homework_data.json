@@ -37,7 +37,7 @@
     "subject": "Storia",
     "givenDate": "2026-12-14",
     "dueDate": "2026-12-21",
-    "completedDate": null,
+    "completedDate": "2026-12-16",
     "tasks": [
       {
         "id": "task-1797315466868-6xzo",
@@ -47,7 +47,7 @@
       {
         "id": "task-1797315466869-yy0s",
         "text": "la fotocopia \"origini di Brescia\".",
-        "completed": false
+        "completed": true
       },
       {
         "id": "task-1797315466869-5rei",
