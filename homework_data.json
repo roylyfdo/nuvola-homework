@@ -1,24 +1,5 @@
 [
   {
-    "id": "box-1796819774366",
-    "subject": "Geografia",
-    "givenDate": "2026-12-09",
-    "dueDate": "2026-12-16",
-    "completedDate": "2026-12-10",
-    "tasks": [
-      {
-        "id": "task-1796819774366-4ti3",
-        "text": "Studiare gli appunti sul planisfero in fotocopia. Chi non aveva i materiale si fa prestare da un compagno e copia a casa per completare il planisfero come spiegato in classe.",
-        "completed": true
-      },
-      {
-        "id": "task-1796819774366-wgau",
-        "text": "pag 118-119 n1 completare l'esercizio osservando le immagini",
-        "completed": true
-      }
-    ]
-  },
-  {
     "id": "box-1796905269527",
     "subject": "Italiano",
     "givenDate": "2026-12-10",
@@ -47,20 +28,6 @@
       {
         "id": "task-1797014748448-nqt1",
         "text": "pg. 184 :-690-692 688",
-        "completed": true
-      }
-    ]
-  },
-  {
-    "id": "box-1797253339560",
-    "subject": "Inglese",
-    "givenDate": "2026-12-14",
-    "dueDate": "2026-12-16",
-    "completedDate": "2026-12-14",
-    "tasks": [
-      {
-        "id": "task-1797253339560-xlkq",
-        "text": "es. 1, 2, 3 pag.185",
         "completed": true
       }
     ]
