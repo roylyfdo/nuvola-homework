@@ -103,43 +103,5 @@
         "completed": false
       }
     ]
-  },
-  {
-    "id": "box-1797423984686",
-    "subject": "Inglese",
-    "givenDate": "2026-12-16",
-    "dueDate": "2026-12-18",
-    "completedDate": null,
-    "tasks": [
-      {
-        "id": "task-1797423984685-vrr1",
-        "text": "Copia e traduci in Functions il dialogo di pag. 56",
-        "completed": false
-      },
-      {
-        "id": "task-1797423984686-31hm",
-        "text": "fai l'es. 2 di pag. 56",
-        "completed": false
-      }
-    ]
-  },
-  {
-    "id": "box-1797424102722",
-    "subject": "Geografia",
-    "givenDate": "2026-12-16",
-    "dueDate": "2027-01-13",
-    "completedDate": null,
-    "tasks": [
-      {
-        "id": "task-1797424102722-oxbj",
-        "text": "Studiare fenomeni endogeni ed esogeni, vulcani e terre motion, formazione di montagne e pianure , strutture del ghiacciaio.",
-        "completed": false
-      },
-      {
-        "id": "task-1797424102722-3l01",
-        "text": "Es pag 64-65 n1,2 (in più perchè la classe fa caos durante il cambio dell'ora)",
-        "completed": false
-      }
-    ]
   }
 ]
