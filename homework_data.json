@@ -1,38 +1,5 @@
 [
   {
-    "id": "box-1796905269527",
-    "subject": "Italiano",
-    "givenDate": "2026-12-10",
-    "dueDate": "2026-12-17",
-    "completedDate": "2026-12-12",
-    "tasks": [
-      {
-        "id": "task-1796905269527-648z",
-        "text": "Studiare bene i verbi essere e avere modo indicativo. Prepararsi per verifica scritta",
-        "completed": true
-      }
-    ]
-  },
-  {
-    "id": "box-1797014748448",
-    "subject": "Matematica",
-    "givenDate": "2026-12-11",
-    "dueDate": "2026-12-17",
-    "completedDate": "2026-12-14",
-    "tasks": [
-      {
-        "id": "task-1797014748448-fl42",
-        "text": "Aritmetica: pg 176 es. 571-574-576-579 -594",
-        "completed": true
-      },
-      {
-        "id": "task-1797014748448-nqt1",
-        "text": "pg. 184 :-690-692 688",
-        "completed": true
-      }
-    ]
-  },
-  {
     "id": "box-1797253390819",
     "subject": "Storia",
     "givenDate": "2026-12-14",
@@ -52,35 +19,6 @@
       {
         "id": "task-1797315466869-5rei",
         "text": "Pag 51 completa",
-        "completed": true
-      }
-    ]
-  },
-  {
-    "id": "box-1797337920225",
-    "subject": "Italiano",
-    "givenDate": "2026-12-15",
-    "dueDate": "2026-12-17",
-    "completedDate": "2026-12-16",
-    "tasks": [
-      {
-        "id": "task-1797337920225-nxph",
-        "text": "Studiare/ripasssare verbi essere e avere indicativo.",
-        "completed": true
-      },
-      {
-        "id": "task-1797337920225-5xf6",
-        "text": "Sul libro blu pag 286 es n 3,",
-        "completed": true
-      },
-      {
-        "id": "task-1797337920225-nse5",
-        "text": "pag 287 es n 5,6.",
-        "completed": true
-      },
-      {
-        "id": "task-1797337920225-4uq6",
-        "text": "prepararsi per la verifica verbi.",
         "completed": true
       }
     ]
