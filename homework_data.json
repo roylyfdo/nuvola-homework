@@ -79,5 +79,19 @@
         "completed": true
       }
     ]
+  },
+  {
+    "id": "box-1797510102803",
+    "subject": "Italiano",
+    "givenDate": "2026-12-17",
+    "dueDate": "2026-12-22",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1797510102803-ulez",
+        "text": "ssegnati giovedì 17 dicembre Studiare essere/avere congiuntivo e imperativo. Libro blu pag 301 n 6,8, pag 305 n 3,4",
+        "completed": false
+      }
+    ]
   }
 ]
