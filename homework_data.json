@@ -88,8 +88,18 @@
     "completedDate": null,
     "tasks": [
       {
-        "id": "task-1797510102803-ulez",
-        "text": "ssegnati giovedì 17 dicembre Studiare essere/avere congiuntivo e imperativo. Libro blu pag 301 n 6,8, pag 305 n 3,4",
+        "id": "task-1797510151544-vogd",
+        "text": "Studiare essere/avere congiuntivo e imperativo.",
+        "completed": false
+      },
+      {
+        "id": "task-1797510151544-u8pg",
+        "text": "Libro blu pag 301 n 6,8,",
+        "completed": false
+      },
+      {
+        "id": "task-1797510151544-c3h9",
+        "text": "pag 305 n 3,4",
         "completed": false
       }
     ]
