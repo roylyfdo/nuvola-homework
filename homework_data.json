@@ -43,25 +43,6 @@
     ]
   },
   {
-    "id": "box-1797435960603",
-    "subject": "Inglese",
-    "givenDate": "2026-12-16",
-    "dueDate": "2026-12-18",
-    "completedDate": "2026-12-16",
-    "tasks": [
-      {
-        "id": "task-1797435960603-501c",
-        "text": "Copia e traduci in Functions il dialogo di pag. 56",
-        "completed": true
-      },
-      {
-        "id": "task-1797435960603-7nis",
-        "text": "e fai l'es. 2 di pag. 56",
-        "completed": true
-      }
-    ]
-  },
-  {
     "id": "box-1797436045137",
     "subject": "Geografia",
     "givenDate": "2026-12-16",
