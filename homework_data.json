@@ -131,13 +131,18 @@
     "completedDate": null,
     "tasks": [
       {
-        "id": "task-1797596608538-or81",
+        "id": "task-1797596641980-muqi",
         "text": "Storia e geo: ripasso per il rientro.",
         "completed": false
       },
       {
-        "id": "task-1797596608539-alm8",
-        "text": "DOPO LE VACANZE IL MARTEDI' SI PORTA ANCHE IL LIBRO DI EPICA, IL GIOVEDì IL TESTO DI ANTOLOGIA QUAADERNOLABORATORIO 1)",
+        "id": "task-1797596641981-6y3f",
+        "text": "DOPO LE VACANZE IL MARTEDI' SI PORTA ANCHE IL LIBRO DI EPICA,",
+        "completed": false
+      },
+      {
+        "id": "task-1797596641988-p9pb",
+        "text": "IL GIOVEDì IL TESTO DI ANTOLOGIA QUAADERNOLABORATORIO 1)",
         "completed": false
       }
     ]
