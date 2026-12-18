@@ -122,5 +122,24 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1797596608539",
+    "subject": "Storia",
+    "givenDate": "2026-12-18",
+    "dueDate": "2027-01-07",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1797596608538-or81",
+        "text": "Storia e geo: ripasso per il rientro.",
+        "completed": false
+      },
+      {
+        "id": "task-1797596608539-alm8",
+        "text": "DOPO LE VACANZE IL MARTEDI' SI PORTA ANCHE IL LIBRO DI EPICA, IL GIOVEDì IL TESTO DI ANTOLOGIA QUAADERNOLABORATORIO 1)",
+        "completed": false
+      }
+    ]
   }
 ]
