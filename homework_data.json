@@ -84,24 +84,5 @@
         "completed": true
       }
     ]
-  },
-  {
-    "id": "box-1797556247449",
-    "subject": "Storia",
-    "givenDate": "2026-12-14",
-    "dueDate": "2026-12-21",
-    "completedDate": null,
-    "tasks": [
-      {
-        "id": "task-1797556247449-jyui",
-        "text": "Studiare le pagg 49 e 50 (in alto)",
-        "completed": false
-      },
-      {
-        "id": "task-1797556247449-7dfg",
-        "text": "e la fotocopia \"origini di Brescia\". Pag 51 completa",
-        "completed": false
-      }
-    ]
   }
 ]
