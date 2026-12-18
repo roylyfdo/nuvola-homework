@@ -146,5 +146,24 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1797596703713",
+    "subject": "Matematica",
+    "givenDate": "2026-12-18",
+    "dueDate": "2027-01-07",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1797596703712-oyk0",
+        "text": "Aritmetica: eseguire le seguenti espressioni pg. 176 566--568-573-575-578-595-597",
+        "completed": false
+      },
+      {
+        "id": "task-1797596703713-g16i",
+        "text": "e i problemi pg. 179 es. 627-63-634-63+43-646",
+        "completed": false
+      }
+    ]
   }
 ]
