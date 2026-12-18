@@ -84,5 +84,24 @@
         "completed": true
       }
     ]
+  },
+  {
+    "id": "box-1797596289438",
+    "subject": "Inglese",
+    "givenDate": "2026-12-18",
+    "dueDate": "2026-12-21",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1797596289438-8joq",
+        "text": "Ascolta e leggi pag. 263",
+        "completed": false
+      },
+      {
+        "id": "task-1797596289438-1gdg",
+        "text": "fai gli esercizi della pagina (risposte complete)",
+        "completed": false
+      }
+    ]
   }
 ]
