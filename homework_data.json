@@ -198,5 +198,24 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1797665203645",
+    "subject": "Matematica",
+    "givenDate": "2026-12-18",
+    "dueDate": "2027-01-08",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1797665203645-axnw",
+        "text": "Geometria:ripassare i problemi con i segmenti ed eseguire le pg113-114-115-116-117.",
+        "completed": false
+      },
+      {
+        "id": "task-1797665203645-owfa",
+        "text": "13-131. Attività pg. 128-129",
+        "completed": false
+      }
+    ]
   }
 ]
