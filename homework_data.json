@@ -117,5 +117,24 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1797664958349",
+    "subject": "Italiano",
+    "givenDate": "2026-12-18",
+    "dueDate": "2027-01-07",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1797664958349-pd46",
+        "text": "Lettura di ALMENO uno dei 6 libri proposti per la gara di lettura (presenti su Classroom) e prendere appunti su un quadernino sui dettagli del libro per prepararsi alla gara di lettura di aprile .",
+        "completed": false
+      },
+      {
+        "id": "task-1797664958349-u8sm",
+        "text": "Ripasso regole gramm.",
+        "completed": false
+      }
+    ]
   }
 ]
