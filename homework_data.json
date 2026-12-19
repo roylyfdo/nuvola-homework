@@ -90,7 +90,7 @@
     "subject": "Inglese",
     "givenDate": "2026-12-18",
     "dueDate": "2026-12-21",
-    "completedDate": null,
+    "completedDate": "2026-12-19",
     "tasks": [
       {
         "id": "task-1797664742173-urtv",
@@ -100,7 +100,7 @@
       {
         "id": "task-1797664742173-d2m1",
         "text": "e fai gli esercizi della pagina (risposte complete)",
-        "completed": false
+        "completed": true
       }
     ]
   },
