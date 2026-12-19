@@ -185,7 +185,7 @@
     "subject": "Italiano",
     "givenDate": "2026-12-18",
     "dueDate": "2027-01-08",
-    "completedDate": null,
+    "completedDate": "2026-12-19",
     "tasks": [
       {
         "id": "task-1797665143670-iwnk",
@@ -195,7 +195,7 @@
       {
         "id": "task-1797665143670-4lqr",
         "text": "Breve riassunto del capitolo 7 La Giustizia",
-        "completed": false
+        "completed": true
       }
     ]
   },
