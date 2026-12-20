@@ -231,5 +231,19 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1797784373546",
+    "subject": "Spagnolo",
+    "givenDate": "2026-12-16",
+    "dueDate": "2027-01-11",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1797784373546-vrac",
+        "text": "Ripasso dei paesi",
+        "completed": false
+      }
+    ]
   }
 ]
