@@ -66,12 +66,12 @@
     "subject": "Italiano",
     "givenDate": "2026-12-17",
     "dueDate": "2026-12-22",
-    "completedDate": null,
+    "completedDate": "2026-12-20",
     "tasks": [
       {
         "id": "task-1797510151544-vogd",
         "text": "Studiare essere/avere congiuntivo e imperativo.",
-        "completed": false
+        "completed": true
       },
       {
         "id": "task-1797510151544-u8pg",
