@@ -217,5 +217,19 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1797784266610",
+    "subject": "Arte",
+    "givenDate": "2026-12-18",
+    "dueDate": "2027-01-08",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1797784266610-r7z7",
+        "text": "Cicladi",
+        "completed": false
+      }
+    ]
   }
 ]
