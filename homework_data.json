@@ -1,29 +1,5 @@
 [
   {
-    "id": "box-1797253390819",
-    "subject": "Storia",
-    "givenDate": "2026-12-14",
-    "dueDate": "2026-12-21",
-    "completedDate": "2026-12-16",
-    "tasks": [
-      {
-        "id": "task-1797315466868-6xzo",
-        "text": "Studiare le pagg 49 e 50 (in alto)",
-        "completed": true
-      },
-      {
-        "id": "task-1797315466869-yy0s",
-        "text": "la fotocopia \"origini di Brescia\".",
-        "completed": true
-      },
-      {
-        "id": "task-1797315466869-5rei",
-        "text": "Pag 51 completa",
-        "completed": true
-      }
-    ]
-  },
-  {
     "id": "box-1797338007186",
     "subject": "Italiano",
     "givenDate": "2026-12-15",
@@ -81,25 +57,6 @@
       {
         "id": "task-1797510151544-c3h9",
         "text": "pag 305 n 3,4",
-        "completed": true
-      }
-    ]
-  },
-  {
-    "id": "box-1797664723757",
-    "subject": "Inglese",
-    "givenDate": "2026-12-18",
-    "dueDate": "2026-12-21",
-    "completedDate": "2026-12-19",
-    "tasks": [
-      {
-        "id": "task-1797664742173-urtv",
-        "text": "Ascolta e leggi pag. 263",
-        "completed": true
-      },
-      {
-        "id": "task-1797664742173-d2m1",
-        "text": "e fai gli esercizi della pagina (risposte complete)",
         "completed": true
       }
     ]
@@ -214,34 +171,6 @@
       {
         "id": "task-1797665203645-owfa",
         "text": "13-131. Attività pg. 128-129",
-        "completed": false
-      }
-    ]
-  },
-  {
-    "id": "box-1797784266610",
-    "subject": "Arte",
-    "givenDate": "2026-12-18",
-    "dueDate": "2027-01-08",
-    "completedDate": null,
-    "tasks": [
-      {
-        "id": "task-1797784266610-r7z7",
-        "text": "Cicladi",
-        "completed": false
-      }
-    ]
-  },
-  {
-    "id": "box-1797784373546",
-    "subject": "Spagnolo",
-    "givenDate": "2026-12-16",
-    "dueDate": "2027-01-11",
-    "completedDate": null,
-    "tasks": [
-      {
-        "id": "task-1797784373546-vrac",
-        "text": "Ripasso dei paesi",
         "completed": false
       }
     ]
