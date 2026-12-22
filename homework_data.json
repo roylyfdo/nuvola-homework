@@ -1,24 +1,5 @@
 [
   {
-    "id": "box-1797338007186",
-    "subject": "Italiano",
-    "givenDate": "2026-12-15",
-    "dueDate": "2026-12-22",
-    "completedDate": "2026-12-18",
-    "tasks": [
-      {
-        "id": "task-1797338007186-fagd",
-        "text": "Antologia: Lettura pag 211 La reegina delle nevi",
-        "completed": true
-      },
-      {
-        "id": "task-1797338007186-dddz",
-        "text": "e riassunto scritto massimo 15 righe",
-        "completed": true
-      }
-    ]
-  },
-  {
     "id": "box-1797436045137",
     "subject": "Geografia",
     "givenDate": "2026-12-16",
@@ -33,30 +14,6 @@
       {
         "id": "task-1797436045137-n6wb",
         "text": "Es pag 64-65 n1,2 (in più perchè la classe fa caos durante il cambio dell'ora)",
-        "completed": true
-      }
-    ]
-  },
-  {
-    "id": "box-1797510102803",
-    "subject": "Italiano",
-    "givenDate": "2026-12-17",
-    "dueDate": "2026-12-22",
-    "completedDate": "2026-12-20",
-    "tasks": [
-      {
-        "id": "task-1797510151544-vogd",
-        "text": "Studiare essere/avere congiuntivo e imperativo.",
-        "completed": true
-      },
-      {
-        "id": "task-1797510151544-u8pg",
-        "text": "Libro blu pag 301 n 6,8,",
-        "completed": true
-      },
-      {
-        "id": "task-1797510151544-c3h9",
-        "text": "pag 305 n 3,4",
         "completed": true
       }
     ]
