@@ -137,7 +137,7 @@
     "subject": "Inglese",
     "givenDate": "2026-12-21",
     "dueDate": "2027-01-08",
-    "completedDate": null,
+    "completedDate": "2026-12-22",
     "tasks": [
       {
         "id": "task-1797867640963-obf7",
@@ -172,7 +172,7 @@
       {
         "id": "task-1797867640963-f93a",
         "text": "Guarda in classroom la storia del sarto di Gloucester.",
-        "completed": false
+        "completed": true
       }
     ]
   },
