@@ -23,12 +23,12 @@
     "subject": "Ed. Civica",
     "givenDate": "2026-12-17",
     "dueDate": "2027-01-07",
-    "completedDate": "2026-12-23",
+    "completedDate": null,
     "tasks": [
       {
         "id": "task-1797664849453-mysc",
         "text": "ealizzare una pubblicità /campagna di sensibilizzazione sul problema del riscaldamento globale e una su quello dei rifiuti(es plastica/riciclo riuso) attraverso uno slogan con immagini, un video, un fumetto, una folastrocca o poesia e altro a tua scelta",
-        "completed": true
+        "completed": false
       }
     ]
   },
