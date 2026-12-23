@@ -189,5 +189,34 @@
         "completed": false
       }
     ]
+  },
+  {
+    "id": "box-1798028635247",
+    "subject": "Tecnologia",
+    "givenDate": "2026-12-22",
+    "dueDate": "2027-01-12",
+    "completedDate": null,
+    "tasks": [
+      {
+        "id": "task-1798028635247-3slg",
+        "text": "Studiare metà di pag.17 e",
+        "completed": false
+      },
+      {
+        "id": "task-1798028635247-3ek6",
+        "text": "ripassare le precedenti.",
+        "completed": false
+      },
+      {
+        "id": "task-1798028635247-hgnd",
+        "text": "Studiare anche la scheda sul quaderno,",
+        "completed": false
+      },
+      {
+        "id": "task-1798028635247-g4kz",
+        "text": "Terminare il rifacimento della verifica",
+        "completed": false
+      }
+    ]
   }
 ]
