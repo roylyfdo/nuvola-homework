@@ -181,12 +181,12 @@
     "subject": "Storia",
     "givenDate": "2026-12-21",
     "dueDate": "2027-01-11",
-    "completedDate": null,
+    "completedDate": "2026-12-23",
     "tasks": [
       {
         "id": "task-1797867714491-5jdo",
         "text": "STORIA E GEO: Chi ha delle insufficienze da recuperare si prepari al rientro dalle vacanze per recupero. Concludere la croce di Desiderio",
-        "completed": false
+        "completed": true
       }
     ]
   }
