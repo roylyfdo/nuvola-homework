@@ -80,7 +80,7 @@
     "subject": "Matematica",
     "givenDate": "2026-12-18",
     "dueDate": "2027-01-07",
-    "completedDate": null,
+    "completedDate": "2026-12-24",
     "tasks": [
       {
         "id": "task-1797665099845-hi78",
@@ -90,7 +90,7 @@
       {
         "id": "task-1797665099845-ip3n",
         "text": "e i problemi pg. 179 es. 627-63-634-63+43-646",
-        "completed": false
+        "completed": true
       }
     ]
   },
