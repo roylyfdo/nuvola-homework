@@ -37,7 +37,7 @@
     "subject": "Italiano",
     "givenDate": "2026-12-18",
     "dueDate": "2027-01-07",
-    "completedDate": null,
+    "completedDate": "2026-12-28",
     "tasks": [
       {
         "id": "task-1797664958349-pd46",
@@ -47,7 +47,7 @@
       {
         "id": "task-1797664958349-u8sm",
         "text": "Ripasso regole gramm.",
-        "completed": false
+        "completed": true
       }
     ]
   },
