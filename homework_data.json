@@ -4,12 +4,12 @@
     "subject": "Geografia",
     "givenDate": "2026-12-16",
     "dueDate": "2027-01-13",
-    "completedDate": null,
+    "completedDate": "2026-12-28",
     "tasks": [
       {
         "id": "task-1797436045137-4uld",
         "text": "Studiare fenomeni endogeni ed esogeni, vulcani e terremoti, formazione di montagne e pianure , strutture del ghiacciaio.",
-        "completed": false
+        "completed": true
       },
       {
         "id": "task-1797436045137-n6wb",
